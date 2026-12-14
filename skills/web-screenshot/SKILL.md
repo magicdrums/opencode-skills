@@ -1,14 +1,14 @@
 ---
 name: web-screenshot
 description: Capture real web application screenshots using Chromium and Chrome DevTools MCP. Supports responsive layouts, authentication, full-page screenshots, component captures, visual validation and application documentation.
-license: MIT
+license: Apache-2.0
 compatibility: opencode
 metadata:
+  author: magicdrums
   version: "1.0.0"
   category: browser-automation
   backend: chrome-devtools-mcp
 ---
-
 # Web Screenshot Skill
 
 ## Objective
